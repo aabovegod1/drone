@@ -1,0 +1,28 @@
+{
+  "schema_version": "rgb_v1_batch_report/v1",
+  "started_at": "2026-04-20T16:08:05.274162+00:00",
+  "commands": [
+    {
+      "experiment_id": "rgb_v1_yolov8n_640_e50",
+      "command": [
+        "F:\\code\\drone_mil_yolov8-main\\drone_mil_yolov8-main\\.venv\\Scripts\\python.exe",
+        "F:\\code\\drone_mil_yolov8-main\\drone_mil_yolov8-main\\scripts\\train_rgb_v1_baseline.py",
+        "--experiment-id",
+        "rgb_v1_yolov8n_640_e50",
+        "--experiment-table",
+        "F:\\code\\drone_mil_yolov8-main\\drone_mil_yolov8-main\\configs\\experiments\\rgb_v1_baselines.yaml",
+        "--dataset-key",
+        "rgb_v1_dryrun",
+        "--name-suffix",
+        "smokecheck"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "experiment_id": "rgb_v1_yolov8n_640_e50",
+      "status": "dry_run"
+    }
+  ],
+  "finished_at": "2026-04-20T16:08:05.274266+00:00"
+}

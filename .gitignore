@@ -1,0 +1,19 @@
+# Ignore backup / raw data artifacts
+1_data/zz_original-data-files/
+
+# Ignore system and cache junk
+*.cache
+.DS_Store
+
+# Ignore Python build artifacts
+__pycache__/
+*.pyc.venv/
+runs/
+4_logs/
+5_predictions/
+experiments/rgb_v1_baseline/runs/
+experiments/rgb_v1_baseline/reports/*.log
+1_data/train/
+1_data/valid/
+1_data/test/
+1_data/z_SAMPLE/

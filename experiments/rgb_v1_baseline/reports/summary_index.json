@@ -1,0 +1,22 @@
+{
+  "schema_version": "rgb_v1_summary_index/v1",
+  "generated_at": "2026-04-20T16:19:16.215530+00:00",
+  "run_count": 3,
+  "runs": [
+    {
+      "experiment_id": "rgb_v1_yolov8n_640_e50__smokecheck",
+      "status": "running",
+      "summary_path": "F:\\code\\drone_mil_yolov8-main\\drone_mil_yolov8-main\\experiments\\rgb_v1_baseline\\runs\\rgb_v1_yolov8n_640_e50__smokecheck\\summary.json"
+    },
+    {
+      "experiment_id": "rgb_v1_yolov8n_640_e50__smokecheck",
+      "status": "completed",
+      "summary_path": "F:\\code\\drone_mil_yolov8-main\\drone_mil_yolov8-main\\experiments\\rgb_v1_baseline\\runs\\rgb_v1_yolov8n_640_e50__smokecheck2\\summary.json"
+    },
+    {
+      "experiment_id": "rgb_v1_yolov8n_640_e50__smokefix",
+      "status": "completed",
+      "summary_path": "F:\\code\\drone_mil_yolov8-main\\drone_mil_yolov8-main\\experiments\\rgb_v1_baseline\\runs\\rgb_v1_yolov8n_640_e50__smokefix\\summary.json"
+    }
+  ]
+}

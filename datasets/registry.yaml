@@ -1,0 +1,35 @@
+schema_version: 1
+datasets:
+  drone_mil_default:
+    description: Original drone_mil single-class dataset bundled with the project.
+    data_yaml: 1_data/data.yaml
+    dataset_root: 1_data
+    stats_report: null
+    modality: rgb
+    split_strategy: existing_project_split
+    class_names:
+      "0": drone
+  rgb_v1:
+    description: Unified RGB_V1 baseline dataset built from Anti-UAV300 RGB and Drone-detection visible videos.
+    data_yaml: F:/UAV_PROJECT/DATA/YOLO/RGB_V1/data.yaml
+    dataset_root: F:/UAV_PROJECT/DATA/YOLO/RGB_V1
+    stats_report: F:/UAV_PROJECT/DATA/YOLO/RGB_V1/stats_report.json
+    modality: rgb
+    split_strategy: video_level_split
+    class_names:
+      "0": drone
+      "1": bird
+      "2": airplane
+      "3": helicopter
+  rgb_v1_dryrun:
+    description: Small RGB_V1 dry-run dataset for smoke tests and wiring validation.
+    data_yaml: F:/UAV_PROJECT/DATA/YOLO/RGB_V1_DRYRUN/data.yaml
+    dataset_root: F:/UAV_PROJECT/DATA/YOLO/RGB_V1_DRYRUN
+    stats_report: F:/UAV_PROJECT/DATA/YOLO/RGB_V1_DRYRUN/stats_report.json
+    modality: rgb
+    split_strategy: video_level_split
+    class_names:
+      "0": drone
+      "1": bird
+      "2": airplane
+      "3": helicopter

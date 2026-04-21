@@ -1,0 +1,65 @@
+schema_version: 1
+experiment_family: rgb_v1_baseline
+description: Baseline experiment table for the unified RGB_V1 detection benchmark.
+
+defaults:
+  enabled: true
+  dataset_key: rgb_v1
+  model: yolov8n.pt
+  epochs: 50
+  imgsz: 640
+  batch: 16
+  device: "0"
+  workers: 8
+  patience: 50
+  seed: 20260420
+  deterministic: true
+  pretrained: true
+  optimizer: auto
+  cos_lr: false
+  amp: true
+  save: true
+  save_period: -1
+  val: true
+  plots: true
+  exist_ok: false
+  fraction: 1.0
+  single_cls: false
+  project_subdir: experiments/rgb_v1_baseline/runs
+  task: detect
+  tags:
+    - rgb_v1
+    - baseline
+    - yolo
+
+experiments:
+  - id: rgb_v1_yolov8n_640_e50
+    enabled: true
+    workers: 2
+    notes: Primary RGB_V1 baseline. Use this first for comparable reporting.
+    tags:
+      - primary
+      - enabled
+
+  - id: rgb_v1_yolov8n_960_e50
+    enabled: false
+    imgsz: 960
+    batch: 8
+    notes: Higher-resolution follow-up baseline for small-target sensitivity checks.
+    tags:
+      - resolution_sweep
+
+  - id: rgb_v1_yolov8n_640_e100
+    enabled: false
+    epochs: 100
+    patience: 100
+    notes: Longer-training baseline to test convergence benefit without changing backbone.
+    tags:
+      - schedule_sweep
+
+  - id: rgb_v1_yolo26n_640_e50
+    enabled: false
+    model: yolo26n.pt
+    notes: Alternate local nano checkpoint baseline if you want to compare against the non-v8 local weight.
+    tags:
+      - alternate_model
