@@ -17,3 +17,4 @@ experiments/rgb_v1_baseline/reports/*.log
 1_data/valid/
 1_data/test/
 1_data/z_SAMPLE/
+.venv/
